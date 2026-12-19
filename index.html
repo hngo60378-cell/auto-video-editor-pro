@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tiểu Phàm Download — Bóc Tách & Tải Video Douyin 4K/1080p Gốc Không Logo</title>
+  <meta name="description"
+    content="Công cụ tải video Douyin (抖音) chuyên sâu chất lượng cao nhất 1080p và 4K UltraHD không logo, sạch watermark. Tự động dịch tên video chuẩn tiếng Việt và đặt tên [TieuPhamDownload].">
+  <link rel="icon" href="brand-logo.webp" type="image/webp">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800;900&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <div class="site-wrapper">
+    <!-- Navbar -->
+    <header class="top-nav">
+      <div class="nav-container">
+        <div class="brand-group">
+          <img src="brand-logo.webp" alt="Logo Tiểu Phàm VietSub" class="brand-logo-img" width="40" height="40">
+          <div class="brand-meta">
+            <span class="brand-title">TIỂU PHÀM DOWNLOAD</span>
+            <span class="brand-engine">DOUYIN 4K / 1080P PRO ENGINE</span>
+          </div>
+        </div>
+
+        <div class="nav-status-group">
+          <div class="status-indicator">
+            <span id="bridgeStatusDot" class="status-pulse-dot is-warn"></span>
+            <span id="bridgeStatusText" class="status-text">ĐANG KIỂM TRA TRÌNH DUYỆT...</span>
+          </div>
+          <button type="button" id="btnToggleSetup" class="btn-sub-tool">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="vertical-align:-2px;margin-right:4px;">
+              <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+              <polyline points="7 10 12 15 17 10"></polyline>
+              <line x1="12" y1="15" x2="12" y2="3"></line>
+            </svg>
+            <span>Tiện Ích 100% Client</span>
+          </button>
+          <a href="https://zalo.me/0378157188" target="_blank" rel="noopener" class="nav-contact-btn">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path
+                d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z">
+              </path>
+            </svg>
+            <span>Zalo Admin: 0378.157.188</span>
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <!-- Main Section -->
+    <main class="content-wrapper">
+      <!-- Hero Header -->
+      <section class="hero-block">
+        <div class="badge-pill">
+          <span class="badge-dot"></span>
+          <span>BÓC TÁCH VIDEO DOUYIN — 100% GỐC KHÔNG WATERMARK</span>
+        </div>
+
+        <h1 class="main-heading">
+          Tải Video Douyin <span class="highlight-gradient">Chuẩn 1080p &amp; 4K</span>
+        </h1>
+
+        <p class="hero-lead">
+          Hỗ trợ bóc tách link đơn, nhiều link cùng lúc hoặc <b>tải toàn bộ video từ Profile/Kênh Douyin</b>. Tự động
+          dịch tiêu đề sang tiếng Việt chuẩn và cho phép chọn chính xác độ phân giải <b>1080p Full HD</b> hoặc <b>4K UltraHD</b> theo ý muốn.
+        </p>
+
+        <!-- Search Input Console -->
+        <div class="search-box-card">
+          <div class="search-box-halo"></div>
+          <div class="search-box-inner">
+            <div class="search-icon-left">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round">
+                <path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path>
+                <path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path>
+              </svg>
+            </div>
+
+            <textarea id="inputUrl" class="url-textarea" rows="1"
+              placeholder="Dán link Douyin (video đơn, nhiều link, hoặc profile douyin.com/user/...)..."
+              autocomplete="off" spellcheck="false"></textarea>
+
+            <div class="search-actions-right">
+              <button type="button" id="btnPaste" class="btn-action-tool" title="Dán từ Clipboard">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"></path>
+                  <rect x="8" y="2" width="8" height="4" rx="1" ry="1"></rect>
+                </svg>
+                <span>Dán</span>
+              </button>
+              <button type="button" id="btnClear" class="btn-action-tool" style="display:none;" title="Xóa">
+                &times;
+              </button>
+              <button type="button" id="btnExtract" class="btn-action-extract">
+                <span class="beam-spinner"></span>
+                <span class="btn-extract-content">
+                  <svg class="lightning-icon" width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+                    <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon>
+                  </svg>
+                  <span class="btn-text-status">BÓC TÁCH VIDEO</span>
+                  <span class="spinner-inline" style="display:none;"></span>
+                </span>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Quick Sample Link -->
+        <div class="quick-helpers-row">
+          <div class="helper-text">
+            <span>Ví dụ test nhanh:</span>
+            <button type="button" class="btn-sample-link"
+              onclick="pasteSampleUrl('https://www.douyin.com/jingxuan?modal_id=7668704171008281910')">
+              <svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor" style="vertical-align: -2px; margin-right: 4px;">
+                <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon>
+              </svg>
+              <span>Thử Video Hoạt Hình 4K (modal_id=7668704171008281910)</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- 100% Client Browser Extension / Userscript Bridge Card -->
+        <div id="clientBridgeSetup" class="bridge-setup-card">
+          <div class="bridge-setup-head">
+            <div class="bridge-setup-title-group">
+              <span class="bridge-badge-chip">CHẾ ĐỘ 100% FRONTEND — KHÔNG QUA SERVER</span>
+              <h2 class="bridge-setup-title">Kết Nối Trình Duyệt Của Bạn Để Bóc Tách &amp; Tải Thẳng Từ CDN Douyin</h2>
+              <p class="bridge-setup-desc">Toàn bộ quá trình quét Profile hàng trăm video, lấy link 4K/1080p và tải file chạy <b>100% trên trình duyệt của bạn</b> (không tốn băng thông/IP server chung, không bị kẹt giới hạn 20 video).</p>
+            </div>
+            <div class="bridge-setup-actions">
+              <a href="tieupham-douyin.user.js" class="btn-bridge-primary">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                  <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                  <polyline points="7 10 12 15 17 10"></polyline>
+                  <line x1="12" y1="15" x2="12" y2="3"></line>
+                </svg>
+                <span>Cài Userscript (.user.js)</span>
+              </a>
+              <a href="https://www.tampermonkey.net/" target="_blank" rel="noopener noreferrer" class="btn-bridge-secondary">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <polyline points="16 18 22 12 16 6"></polyline>
+                  <polyline points="8 6 2 12 8 18"></polyline>
+                </svg>
+                <span>Cài Tampermonkey</span>
+              </a>
+            </div>
+          </div>
+          <div class="bridge-steps-row">
+            <div class="bridge-step-item"><b>Bước 1:</b> Cài tiện ích Tampermonkey từ cửa hàng tiện ích trình duyệt.</div>
+            <div class="bridge-step-item"><b>Bước 2:</b> Bấm <b>Cài Userscript</b> và xác nhận thêm script vào Tampermonkey.</div>
+            <div class="bridge-step-item"><b>Bước 3:</b> Tải lại trang này; trạng thái góc trên sẽ chuyển xanh khi userscript kết nối.</div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Feature Badges Grid (Google Style) -->
+      <section class="tech-specs-grid" data-reveal>
+        <div class="spec-card">
+          <div class="spec-icon spec-icon-blue">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect>
+              <line x1="8" y1="21" x2="16" y2="21"></line>
+              <line x1="12" y1="17" x2="12" y2="21"></line>
+            </svg>
+          </div>
+          <div class="spec-title">Chuẩn Độ Phân Giải</div>
+          <div class="spec-desc">Chọn 1080p tải đúng 1080p, chọn 4K tải đúng 4K — không bị nhảy sai luồng phân giải.</div>
+        </div>
+        <div class="spec-card">
+          <div class="spec-icon spec-icon-green">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="12" cy="12" r="10"></circle>
+              <line x1="2" y1="12" x2="22" y2="12"></line>
+              <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path>
+            </svg>
+          </div>
+          <div class="spec-title">Tự Động Dịch Tiếng Việt</div>
+          <div class="spec-desc">Tên video tiếng Trung được dịch chuẩn tiếng Việt và tự động đặt tên file khi lưu về máy.</div>
+        </div>
+        <div class="spec-card">
+          <div class="spec-icon spec-icon-amber">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+              <polyline points="9 12 11 14 15 10"></polyline>
+            </svg>
+          </div>
+          <div class="spec-title">Sạch 100% Logo &amp; ID</div>
+          <div class="spec-desc">Bóc tách trực tiếp từ CDN ByteDance gốc, không logo mờ, không watermark ở 4 góc.</div>
+        </div>
+        <div class="spec-card">
+          <div class="spec-icon spec-icon-purple">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <polygon points="12 2 2 7 12 12 22 7 12 2"></polygon>
+              <polyline points="2 17 12 22 22 17"></polyline>
+              <polyline points="2 12 12 17 22 12"></polyline>
+            </svg>
+          </div>
+          <div class="spec-title">Tải Theo Kênh / Profile</div>
+          <div class="spec-desc">Hỗ trợ dán link profile Douyin để quét danh sách video và tải hàng loạt mượt mà.</div>
+        </div>
+      </section>
+
+      <!-- Result Container -->
+      <section id="resultSection" class="results-container" style="display:none;">
+
+        <!-- Loading -->
+        <div id="loadingBox" class="state-card loading-card" style="display:none;">
+          <div class="radar-spinner"></div>
+          <div class="state-head">Đang giải mã và bóc tách luồng video Douyin...</div>
+          <div class="state-details">Đang kết nối API Douyin Core để lấy danh sách độ phân giải và tự động dịch tiêu đề</div>
+        </div>
+
+        <!-- Error Card -->
+        <div id="errorBox" class="state-card error-card" style="display:none;">
+          <div class="error-badge">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" style="vertical-align: -2px; margin-right: 4px;">
+              <path d="m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3Z"></path>
+              <line x1="12" y1="9" x2="12" y2="13"></line>
+              <line x1="12" y1="17" x2="12.01" y2="17"></line>
+            </svg>
+            <span>THÔNG BÁO TỪ HỆ THỐNG</span>
+          </div>
+          <div class="state-head" id="errorTitle">Không tìm thấy video Douyin</div>
+          <div class="state-details" id="errorDesc">Vui lòng kiểm tra lại liên kết hoặc thử dán link chứa modal_id/video ID.</div>
+          <button type="button" class="btn-retry-action" onclick="resetSearch()">Thử lại với link khác</button>
+        </div>
+
+        <!-- CASE A: Single Video Presentation Card -->
+        <div id="singleVideoCard" class="single-display-card" style="display:none;">
+          <div class="single-card-grid">
+            <!-- Col 1: Vertical Smartphone Thumb Frame -->
+            <div class="single-thumb-wrapper">
+              <div class="smart-frame">
+                <img id="singleThumb" src="" alt="Thumbnail Video Douyin" loading="lazy">
+                <div class="smart-frame-overlay">
+                  <span class="video-duration-pill" id="singleDuration">00:00</span>
+                  <span class="video-res-pill" id="singleMaxResBadge">1080P FULL HD</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Col 2: Info & Action Controls -->
+            <div class="single-content-wrapper">
+              <div class="author-profile-row">
+                <img id="singleAuthorAvatar" class="creator-avatar" src="" alt="Creator Avatar">
+                <div class="creator-meta">
+                  <span class="creator-name" id="singleAuthorName">Douyin Creator</span>
+                  <span class="verified-tag">
+                    <span class="verified-dot"></span>
+                    <span>DOUYIN PURE STREAM • NO WATERMARK</span>
+                  </span>
+                </div>
+              </div>
+
+              <!-- Translated Vietnamese Title -->
+              <div class="title-container">
+                <div class="trans-badge">
+                  <span class="trans-dot"></span>
+                  <span>TIÊU ĐỀ TIẾNG VIỆT (TỰ ĐỘNG DỊCH):</span>
+                </div>
+                <h2 class="video-description-text" id="singleTitle">Tiêu đề video tiếng Việt</h2>
+                <div class="original-title-text" id="singleOriginalTitle"></div>
+              </div>
+
+              <!-- Quality Selector Selector Tabs -->
+              <div class="quality-selector-wrap">
+                <div class="quality-header-label">
+                  <span>CHỌN ĐỘ PHÂN GIẢI CẦN TẢI:</span>
+                  <span class="quality-sub-hint">(Bấm chọn để đổi chất lượng tải)</span>
+                </div>
+                <div class="quality-chips-container" id="qualityChipsRow">
+                  <!-- Dynamically injected: 4K, 2K, 1080p, 720p, MP3 -->
+                </div>
+              </div>
+
+              <!-- Action Buttons -->
+              <div class="action-buttons-row">
+                <button type="button" id="btnSingleDownload" class="btn-main-download">
+                  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                    <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                    <polyline points="7 10 12 15 17 10"></polyline>
+                    <line x1="12" y1="15" x2="12" y2="3"></line>
+                  </svg>
+                  <span id="btnSingleDownloadText">TẢI VIDEO XUỐNG (1080P)</span>
+                </button>
+
+                <button type="button" id="btnCopyDirectLink" class="btn-secondary-copy">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
+                    <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+                  </svg>
+                  <span>Copy Link CDN</span>
+                </button>
+              </div>
+
+              <!-- Filename Preview Card -->
+              <div class="filename-preview-box">
+                <span class="preview-label">Tên file lưu tự động (Chuẩn tiếng Việt):</span>
+                <code id="singleFilenamePreview" class="preview-filename-text">[TieuPhamDownload]video.mp4</code>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- CASE B: Multi-Video Batch Grid -->
+        <div id="batchVideoSection" class="batch-display-section" style="display:none;">
+          <div class="batch-top-bar">
+            <div class="batch-status-text">
+              <span class="batch-title-label">DANH SÁCH VIDEO ĐÃ BÓC TÁCH</span>
+              <span class="batch-count-badge">Đã chọn: <b id="selectedCountText">0</b> / <span
+                  id="totalCountText">0</span> video</span>
+            </div>
+
+            <div class="batch-button-group">
+              <button type="button" class="btn-sub-tool" onclick="selectAllVideos(true)">Chọn tất cả</button>
+              <button type="button" class="btn-sub-tool" onclick="selectAllVideos(false)">Bỏ chọn</button>
+
+              <button type="button" id="btnPickFolder" class="btn-sub-tool" title="Chọn sẵn 1 thư mục trên máy tính để tải thẳng hàng loạt không hiện bảng Lưu Tệp">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="vertical-align:-2px;margin-right:4px;">
+                  <path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z"></path>
+                </svg>
+                <span>Chọn Thư Mục Lưu</span>
+              </button>
+
+              <div class="batch-quality-dropdown-wrap">
+                <span class="batch-dropdown-label">Chất lượng:</span>
+                <select id="batchQualitySelect" class="btn-sub-tool select-quality-picker">
+                  <option value="1080p" selected>1080p Full HD (Khuyên Dùng)</option>
+                  <option value="max">Tốt nhất (4K / 2K nếu có)</option>
+                  <option value="720p">720p HD</option>
+                  <option value="audio">Âm thanh gốc (MP3)</option>
+                </select>
+              </div>
+
+              <button type="button" id="btnBatchDownload" class="btn-batch-action" onclick="startBatchDownload()">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                  <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                  <polyline points="7 10 12 15 17 10"></polyline>
+                  <line x1="12" y1="15" x2="12" y2="3"></line>
+                </svg>
+                <span id="btnBatchText">TẢI CÁC VIDEO ĐÃ CHỌN (0)</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- Sequential Progress Banner -->
+          <div id="batchProgressBanner" class="progress-banner-card" style="display:none;">
+            <div class="progress-banner-header">
+              <div class="progress-live-label">
+                <span class="progress-live-pulse"></span>
+                <span id="progressCurrentStatus">Đang tải video 1/5: [TieuPhamDownload]...</span>
+              </div>
+              <button type="button" class="btn-stop-download" onclick="cancelBatchDownload()">Dừng tải</button>
+            </div>
+            <div class="progress-track-bg">
+              <div id="progressBarFill" class="progress-track-active" style="width: 0%;"></div>
+            </div>
+          </div>
+
+          <!-- Video Grid -->
+          <div id="videoGrid" class="batch-video-grid">
+            <!-- Dynamically populated cards -->
+          </div>
+
+          <!-- Unlimited Profile Pagination Bar -->
+          <div id="profilePaginationBar" class="profile-pagination-bar" style="display:none;">
+            <div id="profilePaginationStatus" class="pagination-status-text">Đang tải danh sách video...</div>
+            <div class="pagination-actions-group">
+              <button type="button" id="btnLoadMoreProfile" class="btn-sub-tool btn-load-more" onclick="loadMoreProfileVideos()">Tải Thêm (+30 Video)</button>
+              <button type="button" id="btnAutoLoadAllProfile" class="btn-batch-action btn-auto-load" onclick="autoLoadAllProfileVideos()">Quét Toàn Bộ Video Trên Kênh</button>
+              <button type="button" id="btnStopLoadAll" class="btn-stop-download" style="display:none;" onclick="stopAutoLoadProfile()">Dừng Quét</button>
+            </div>
+          </div>
+        </div>
+
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="app-footer">
+      <div class="footer-inner">
+        <div class="footer-left-info">
+          Tải video Douyin 4K/1080p gốc không logo — Dịch tên tự động sang tiếng Việt chuẩn xác
+        </div>
+        <div class="footer-right-info">
+          Bản quyền thuộc <b>Tiểu Phàm VietSub PRO</b> &bull; Hỗ trợ kỹ thuật: <b>Ngô Đại Hiếu</b> (Zalo: 0378.157.188)
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+
+</html>
